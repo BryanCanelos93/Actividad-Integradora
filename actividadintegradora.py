@@ -85,3 +85,7 @@ print(f"Descuento de seguro social: {seg_soc:.2f}")
 print(f"Salario neto a pagar: {neto:.2f}")
 
 
+# Mejora (Manuel Arce): cálculo referencial del fondo de reserva (8.33 % del salario bruto)
+fondo_reserva = bruto * 0.0833
+print(f"Fondo de reserva (referencial 8.33 %): {fondo_reserva:.2f}")
+print(f"Neto + fondo de reserva (referencial): {neto + fondo_reserva:.2f}")
